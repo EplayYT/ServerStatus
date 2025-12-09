@@ -1,0 +1,12 @@
+name: ServerStatusPlugin
+main: com.example.serverstatus.ServerStatusPlugin
+version: 1.0
+api-version: 1.16.5
+
+commands:
+  serverstatus:
+    description: Sunucu durumunu gösterir
+    usage: /serverstatus
+  checkserver:
+    description: sunucuyu kontrol eder
+    usage: /checkserver <host> [port]
